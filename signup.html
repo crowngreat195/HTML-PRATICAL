@@ -1,0 +1,173 @@
+<!doctype html>
+<html>
+  <head>
+    <title>SIGN UP</title>
+  </head>
+  <body>
+    <div class="signup-box">
+      <h1>SIGN UP</h1>
+
+      <form action="signup.html" method="post">
+        <label for="full-name">Name:</label>
+        <input
+          type="text"
+          id="full-name"
+          required
+          name="name"
+          placeholder="Full name"
+        />
+
+        <br /><br />
+
+        <label for="email">Email:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          placeholder="Email"
+        />
+
+        <br /><br />
+
+        <label for="password">Password:</label>
+        <input
+          type="password"
+          id="password"
+          name="password "
+          required
+          placeholder="Password"
+        />
+        <br />
+        <input type="checkbox" id="show-password" />
+        <label for="show-password">Show Password</label>
+
+        <script>
+          const password = document.getElementById("password");
+          const showPassword = document.getElementById("show-password");
+
+          showPassword.addEventListener("change", function () {
+            if (showPassword.checked) {
+              password.type = "text";
+            } else {
+              password.type = "password";
+            }
+          });
+        </script>
+
+        <br /><br />
+
+        <label for="confirm-password"> Confirm Password:</label>
+        <input
+          type="password"
+          id="confirm-password"
+          name="confirm password"
+          required
+          placeholder="Confirm Password"
+        />
+        <br />
+        <input type="checkbox" id="show-confirm-password" />
+        <label for="show-confirm-password">show password</label>
+
+        <script>
+          const confirmPassword = document.getElementById("confirm-password");
+          const showConfirmPassword = document.getElementById(
+            "show-confirm-password",
+          );
+
+          showConfirmPassword.addEventListener("change", function () {
+            if (showConfirmPassword.checked) {
+              confirmPassword.type = "text";
+            } else {
+              confirmPassword.type = "password";
+            }
+          });
+        </script>
+
+        <br /><br />
+
+        <p>Choose Gender:</p>
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="male" value="male" required />
+        <br />
+        <label for="female">Female</label>
+        <input type="radio" name="gender" id="female" value="female" />
+
+        <br /><br />
+
+        <label for="state">State:</label>
+        <input
+          type="text"
+          id="state"
+          name="state"
+          value=""
+          placeholder="select state"
+          list="states"
+          required
+        />
+
+        <datalist id="states">
+          <option value="Abia"></option>
+          <option value="Adamawa"></option>
+          <option value="Akwa Ibom"></option>
+          <option value="Anambra"></option>
+          <option value="Bauchi"></option>
+          <option value="Bayelsa"></option>
+          <option value="Benue"></option>
+          <option value="Borno"></option>
+          <option value="Cross River"></option>
+          <option value="Delta"></option>
+          <option value="Ebonyi"></option>
+          <option value="Edo"></option>
+          <option value="Ekiti"></option>
+          <option value="Enugu"></option>
+          <option value="Gombe"></option>
+          <option value="Imo"></option>
+          <option value="Jigawa"></option>
+          <option value="Kaduna"></option>
+          <option value="Kano"></option>
+          <option value="Katsina"></option>
+          <option value="Kebbi"></option>
+          <option value="Kogi"></option>
+          <option value="Kwara"></option>
+          <option value="Lagos"></option>
+          <option value="Nasarawa"></option>
+          <option value="Niger"></option>
+          <option value="Ogun"></option>
+          <option value="Ondo"></option>
+          <option value="Osun"></option>
+          <option value="Oyo"></option>
+          <option value="Plateau"></option>
+          <option value="Rivers"></option>
+          <option value="Sokoto"></option>
+          <option value="Taraba"></option>
+          <option value="Yobe"></option>
+          <option value="Zamfara"></option>
+          <option value="Abuja"></option>
+        </datalist>
+
+        <br /><br />
+
+        <label for="birth">Date of birth</label>
+        <input type="date" name="birth" id="birth" required />
+
+        <br /><br />
+
+        <input type="submit" value="Submit" />
+
+        <br /><br />
+
+        <label for="message">Having Problem Signing Up Message Us:</label>
+        <br />
+        <textarea id="message" placeholder="Message"></textarea>
+
+        <br /><br />
+
+        Already have account?<a href="login.html" target="_blank">LOGIN</a>
+      </form>
+    </div>
+    <a href="index.html" target="_blank" >Back to HOME</a>
+    <br><br>
+    <footer>&copy;Crown Great</footer>
+  </body>
+</html>
